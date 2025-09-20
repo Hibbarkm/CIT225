@@ -1,0 +1,7 @@
+
+Pattern	Meaning
+*.log	Ignores all .log files
+temp/	Ignores the entire temp directory
+*.tmp	Ignores all .tmp files
+!important.log	Does not ignore important.log (negates previous rule)
+# Comment	Adds a comment for documentation
